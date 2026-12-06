@@ -1,0 +1,390 @@
+{
+    "data":  {
+                 "packagecategory":  [
+                                         {
+                                             "id":  146,
+                                             "title":  "Features \u0026 Deliverables",
+                                             "card":  [
+                                                          {
+                                                              "id":  1044,
+                                                              "title":  "Best For",
+                                                              "basic_type":  "Startups, Local Shops, Sole Proprietors",
+                                                              "advance_type":  "Growing Local Businesses, Service Providers",
+                                                              "professional_type":  "Multi-Location Businesses, Regional Chains",
+                                                              "premium_type":  "Enterprises, Franchises, Competitive Local Markets"
+                                                          },
+                                                          {
+                                                              "id":  1045,
+                                                              "title":  "GMB Locations Included",
+                                                              "basic_type":  "1",
+                                                              "advance_type":  "1 + Website optimization",
+                                                              "professional_type":  "3 + Website Optimization",
+                                                              "premium_type":  null
+                                                          },
+                                                          {
+                                                              "id":  1046,
+                                                              "title":  "Monthly Pricing",
+                                                              "basic_type":  "$399",
+                                                              "advance_type":  "$699",
+                                                              "professional_type":  "$1599",
+                                                              "premium_type":  null
+                                                          },
+                                                          {
+                                                              "id":  1047,
+                                                              "title":  "Quarterly Pricing (10% Off)",
+                                                              "basic_type":  "$1099 (Save $100)",
+                                                              "advance_type":  "$1,899 (Save $200)",
+                                                              "professional_type":  "$4,299 (Save $500)",
+                                                              "premium_type":  null
+                                                          },
+                                                          {
+                                                              "id":  1048,
+                                                              "title":  "Annual Pricing (20% Off)",
+                                                              "basic_type":  "$3,799 (Save $1,000)",
+                                                              "advance_type":  "$6,699 (Save $1,700)",
+                                                              "professional_type":  "$15,399 (Save $3,800)",
+                                                              "premium_type":  null
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  147,
+                                             "title":  "Agency Expertise \u0026 Support",
+                                             "card":  [
+                                                          {
+                                                              "id":  1049,
+                                                              "title":  "Award-Winning Agency Expertise",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1050,
+                                                              "title":  "Dedicated Local SEO Expert",
+                                                              "basic_type":  "False",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  148,
+                                             "title":  "Initial Setup \u0026 Access",
+                                             "card":  [
+                                                          {
+                                                              "id":  1051,
+                                                              "title":  "Google My Business (GMB) Setup \u0026 Optimization",
+                                                              "basic_type":  "Basic setup \u0026 verification",
+                                                              "advance_type":  "Full optimization with posts \u0026 photos",
+                                                              "professional_type":  "Multi-location GMB management",
+                                                              "premium_type":  "Advanced GMB strategy with weekly updates"
+                                                          },
+                                                          {
+                                                              "id":  1052,
+                                                              "title":  "Google Analytics \u0026 Search Console Setup",
+                                                              "basic_type":  "Basic GA \u0026 GSC setup",
+                                                              "advance_type":  "Full integration with goal tracking",
+                                                              "professional_type":  "Custom dashboard for multi-location tracking",
+                                                              "premium_type":  "Advanced data insights with heatmap setup"
+                                                          },
+                                                          {
+                                                              "id":  1053,
+                                                              "title":  "NAP Consistency",
+                                                              "basic_type":  "Basic NAP audit",
+                                                              "advance_type":  "Regular monitoring",
+                                                              "professional_type":  "Multi-location NAP management",
+                                                              "premium_type":  "Ongoing NAP consistency checks"
+                                                          },
+                                                          {
+                                                              "id":  1054,
+                                                              "title":  "Google Business Profile Address Matching",
+                                                              "basic_type":  "Basic verification",
+                                                              "advance_type":  "Ensuring accuracy across directories",
+                                                              "professional_type":  "Multi-location consistency checks",
+                                                              "premium_type":  "AI-driven location data optimization"
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  149,
+                                             "title":  "On-Page Local SEO Optimization (Website)",
+                                             "card":  [
+                                                          {
+                                                              "id":  1055,
+                                                              "title":  "Local Keyword Research \u0026 Mapping",
+                                                              "basic_type":  "5 local keywords",
+                                                              "advance_type":  "10 local keywords",
+                                                              "professional_type":  "20 local keywords",
+                                                              "premium_type":  "Custom keyword clusters for each location"
+                                                          },
+                                                          {
+                                                              "id":  1056,
+                                                              "title":  "Titles \u0026 Meta Descriptions (For Local SEO",
+                                                              "basic_type":  "For 5 keywords",
+                                                              "advance_type":  "For 10 keywords",
+                                                              "professional_type":  "For 20 keywords",
+                                                              "premium_type":  "Custom optimization for multiple locations"
+                                                          },
+                                                          {
+                                                              "id":  1057,
+                                                              "title":  "Adding Address to Current Website",
+                                                              "basic_type":  "Address added to homepage",
+                                                              "advance_type":  "Address added across contact pages",
+                                                              "professional_type":  "Structured local data integration",
+                                                              "premium_type":  "Multi-location address optimization"
+                                                          },
+                                                          {
+                                                              "id":  1058,
+                                                              "title":  "Geo-Targeted Landing Page Creation (monthly)",
+                                                              "basic_type":  "1 page",
+                                                              "advance_type":  "3 page",
+                                                              "professional_type":  "5 page",
+                                                              "premium_type":  "Custom pages for each service area/location"
+                                                          },
+                                                          {
+                                                              "id":  1059,
+                                                              "title":  "Blog posting with Locally-Optimized Terms",
+                                                              "basic_type":  "1 posts/month",
+                                                              "advance_type":  "4 posts/month",
+                                                              "professional_type":  "8 posts/month",
+                                                              "premium_type":  "AI-driven local content posting"
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  150,
+                                             "title":  "Local Citation Management \u0026 Business Listings",
+                                             "card":  [
+                                                          {
+                                                              "id":  1060,
+                                                              "title":  "Citation Management Across Platforms",
+                                                              "basic_type":  "Google Business Profile",
+                                                              "advance_type":  "Google, Bing, Apple Maps",
+                                                              "professional_type":  "Google, Bing, Apple Maps, Facebook",
+                                                              "premium_type":  "40+ high-authority business directories"
+                                                          },
+                                                          {
+                                                              "id":  1061,
+                                                              "title":  "Facebook Business Page Setup or Review",
+                                                              "basic_type":  "âœ˜",
+                                                              "advance_type":  "Setup \u0026 optimization",
+                                                              "professional_type":  "Full setup \u0026 check-in management",
+                                                              "premium_type":  "Advanced engagement \u0026 verification"
+                                                          },
+                                                          {
+                                                              "id":  1062,
+                                                              "title":  "Business Details (SEO Optimized",
+                                                              "basic_type":  "Business name, logo, hours, phone, address",
+                                                              "advance_type":  "Social media links, payment methods",
+                                                              "professional_type":  "SEO-optimized descriptions for each location",
+                                                              "premium_type":  "AI-enhanced descriptions for high engagement"
+                                                          },
+                                                          {
+                                                              "id":  1063,
+                                                              "title":  "Business name",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1064,
+                                                              "title":  "Address",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1065,
+                                                              "title":  "Phone Number",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1066,
+                                                              "title":  "Description",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1067,
+                                                              "title":  "Category",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1068,
+                                                              "title":  "True",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1069,
+                                                              "title":  "Working hours",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1070,
+                                                              "title":  "Social media links",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1071,
+                                                              "title":  "Appointment Options",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1072,
+                                                              "title":  "Payment methods",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1073,
+                                                              "title":  "Services/ products list update",
+                                                              "basic_type":  "5",
+                                                              "advance_type":  "10",
+                                                              "professional_type":  "15",
+                                                              "premium_type":  "25+"
+                                                          },
+                                                          {
+                                                              "id":  1074,
+                                                              "title":  "Active Citation Data Management",
+                                                              "basic_type":  "10 citations/month",
+                                                              "advance_type":  "25 citations/month",
+                                                              "professional_type":  "50 citations/month",
+                                                              "premium_type":  "100+ citations across high-authority directories"
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  151,
+                                             "title":  "Local Link Building \u0026 Authority",
+                                             "card":  [
+                                                          {
+                                                              "id":  1075,
+                                                              "title":  "Local Link Building/ month",
+                                                              "basic_type":  "5 local backlinks",
+                                                              "advance_type":  "10 local backlinks",
+                                                              "professional_type":  "15 local backlinks",
+                                                              "premium_type":  "25+ premium local backlinks"
+                                                          },
+                                                          {
+                                                              "id":  1076,
+                                                              "title":  "Local PR \u0026 Media Outreach (*additional charges for media PR)",
+                                                              "basic_type":  "âœ˜",
+                                                              "advance_type":  "âœ˜",
+                                                              "professional_type":  "Local media partnerships*",
+                                                              "premium_type":  "Advanced PR strategies with media features across locations*"
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  152,
+                                             "title":  "Review Generation \u0026 Reputation Management",
+                                             "card":  [
+                                                          {
+                                                              "id":  1077,
+                                                              "title":  "Review Generation \u0026 Management",
+                                                              "basic_type":  "Basic review strategy",
+                                                              "advance_type":  "Review campaigns with automated follow-ups",
+                                                              "professional_type":  "Multi-location review management",
+                                                              "premium_type":  "Advanced reputation management across platforms"
+                                                          },
+                                                          {
+                                                              "id":  1078,
+                                                              "title":  "Facebook Check-ins/Verification of Location",
+                                                              "basic_type":  "âœ˜",
+                                                              "advance_type":  "Check-in management",
+                                                              "professional_type":  "Location-based engagement strategies",
+                                                              "premium_type":  "AI-powered location verification"
+                                                          },
+                                                          {
+                                                              "id":  1079,
+                                                              "title":  "Positive Review Strategy",
+                                                              "basic_type":  "Request system for positive reviews",
+                                                              "advance_type":  "Automated review generation system",
+                                                              "professional_type":  "Multi-platform review management",
+                                                              "premium_type":  "AI-driven review engagement"
+                                                          },
+                                                          {
+                                                              "id":  1080,
+                                                              "title":  "Review Notifications \u0026 Trackin",
+                                                              "basic_type":  "âœ˜",
+                                                              "advance_type":  "Basic review tracking",
+                                                              "professional_type":  "Multi-location review performance tracking",
+                                                              "premium_type":  "Advanced AI-based sentiment analysis"
+                                                          }
+                                                      ]
+                                         },
+                                         {
+                                             "id":  153,
+                                             "title":  "Reporting, Dashboard Access \u0026 Support",
+                                             "card":  [
+                                                          {
+                                                              "id":  1081,
+                                                              "title":  "Monthly Reports \u0026 Local SEO Analytics",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1082,
+                                                              "title":  "Complete Local Rankings Report",
+                                                              "basic_type":  "False",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1083,
+                                                              "title":  "Reports on Citations Built Per Location (monthly)",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1084,
+                                                              "title":  "Access to W3eraâ€™s Client Dashboard",
+                                                              "basic_type":  "False",
+                                                              "advance_type":  "False",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          },
+                                                          {
+                                                              "id":  1085,
+                                                              "title":  "Customer Support",
+                                                              "basic_type":  "True",
+                                                              "advance_type":  "True",
+                                                              "professional_type":  "True",
+                                                              "premium_type":  "True"
+                                                          }
+                                                      ]
+                                         }
+                                     ]
+             }
+}

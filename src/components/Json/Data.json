@@ -1,0 +1,562 @@
+{
+    "Digital_Marketing_Channels": {
+      "title": "Integrated Digital Marketing Channels",
+      "description":"Be Found. Be Heard",
+      "is_icon":true,
+      "card": [
+        {
+          "id": 63,
+          "icon":"/images/digital1.png",
+          "title": "Google Adwords",
+          " icon_alt":"",
+          "description": "<p>At W3Era, our  rofessionals understand that Blog commenting generates useful and relevant backlinks from your niche. If you use our  rofessional Blog Commenting Service then we assure you to provide good relationships and a network of connections through various relevant blogs. We never do blog commenting with the direct intention of link building; instead, we participate in discussions, ask questions, and give answers for knowledge sharing. In this process, we may also get the backlinks for the website.</p>"
+        },
+        {
+          "id": 64,
+          "icon":"/images/digital2.png",
+          "title": "Seo",
+         " icon_alt":"",
+          "description": "<p>Commenting Policy – we do blog commenting in a very natural way instead of a promotional activity.</strong></p><p>Best Anchor text – We always use the best anchor text according to your business.</strong></p><p>Manual Submissions – We only do manual submissions.</strong></p><p>Flexible Plans – we offer various plans according to the number of blog comments.</strong></p><p>Valuable Comments – We believe in a respectable commenting process which increases your brand reputation, that is why we avoid leaving comments with harsh or rude words.</strong></p><p>Focus on Quality blogs – We only use high-quality, do-follow blogs.</strong></p><p>Deep Linking – We also create deep links.</strong></p><p>Avoid Spamming – We are against spamming, so we always follow an ethical blog commenting policy.</strong></p>"
+        },
+        {
+          "id": 65,
+          "icon":"/images/digital4.png",
+          "title": "Content",
+          " icon_alt":"",
+          "description": "<p>High-Class Backlinks – Best way to generate high-class backlinks.</strong></p><p>High Traffic – Instant results of high traffic towards a website.</strong></p><p>Generate Opportunity – Consistent and good performance in discussions and fruitful comments may generate opportunities for you, like proposals for more discussions and guest posting as well.</strong></p><p>Profile Recognition – By adding knowledgeable and helpful comments, you may increase your profile recognition.</strong></p><p>Targeted Traffic – Niche blog commenting service provides targeted traffic.</strong></p>"
+        },
+        {
+            "id": 66,
+            "icon":"/images/digital4.png",
+            "title": "Website Enhancement",
+            " icon_alt":"",
+            "description": "<p>High-Class Backlinks – Best way to generate high-class backlinks.</strong></p><p>High Traffic – Instant results of high traffic towards a website.</strong></p><p>Generate Opportunity – Consistent and good performance in discussions and fruitful comments may generate opportunities for you, like proposals for more discussions and guest posting as well.</strong></p><p>Profile Recognition – By adding knowledgeable and helpful comments, you may increase your profile recognition.</strong></p><p>Targeted Traffic – Niche blog commenting service provides targeted traffic.</strong></p>"
+          },
+          {
+            "id": 67,
+            "icon":"/images/digital5.png",
+            "title": "Social Media Marketing",
+            "description": "<p>High-Class Backlinks – Best way to generate high-class backlinks.</strong></p><p>High Traffic – Instant results of high traffic towards a website.</strong></p><p>Generate Opportunity – Consistent and good performance in discussions and fruitful comments may generate opportunities for you, like proposals for more discussions and guest posting as well.</strong></p><p>Profile Recognition – By adding knowledgeable and helpful comments, you may increase your profile recognition.</strong></p><p>Targeted Traffic – Niche blog commenting service provides targeted traffic.</strong></p>"
+          },
+          {
+            "id": 68,
+            "icon":"/images/digital6.png",
+            "title": "Email Marketing",
+            "description": "<p>High-Class Backlinks – Best way to generate high-class backlinks.</strong></p><p>High Traffic – Instant results of high traffic towards a website.</strong></p><p>Generate Opportunity – Consistent and good performance in discussions and fruitful comments may generate opportunities for you, like proposals for more discussions and guest posting as well.</strong></p><p>Profile Recognition – By adding knowledgeable and helpful comments, you may increase your profile recognition.</strong></p><p>Targeted Traffic – Niche blog commenting service provides targeted traffic.</strong></p>"
+          }
+      ]
+    },
+    "Digital_Marketing_Process": {
+      "title": "ROI Driven Digital Marketing Process",
+      "description":"",
+      "is_icon":true,
+      "card": [
+        {
+          "id": 63,
+          "icon":"/images/process1.png",
+          " icon_alt":"",
+          "description": "Goal Analysis"
+        },
+        {
+          "id": 64,
+          "icon":"/images/process2.png",
+          " icon_alt":"",
+          "description": "Audience Research   "
+        },
+        {
+          "id": 65,
+          "icon":"/images/process4.png",
+          " icon_alt":"",
+          "description": "Competition Analysis"
+        },
+        {
+            "id": 66,
+            "icon":"/images/process4.png",
+            " icon_alt":"",
+            "description": "Finding Channels"
+          },
+          {
+            "id": 67,
+            "icon":"/images/process5.png",
+            " icon_alt":"",
+            "description": "Creating Content"
+          },
+          {
+            "id": 68,
+            "icon":"/images/process6.png",
+            " icon_alt":"",
+            "description": "Measuring Results"
+          }
+      ]
+    },
+   "dallas_seo_services": {
+    "title":"Industries that have Benefitted from Our Dallas SEO Services",
+     "cards": [
+      {
+       "icons":"/images/static8.svg",
+       "title":"Education",
+       "link":"seo-by-industry/education",
+       "description":"Education institutions reach on top rank by availing of our services from our SEO professionals. This helps in enhancing revenue exponentially."
+    }
+      ,
+    {
+      "icons":"/images/static1.svg",
+       "title":"Jewellary Business",
+       "link":"seo-by-industry/jewellery",
+       "description":"Jewellery businesses attract mainly women. As an e-commerce website, we offer effective e-commerce SEO services that help in improving your website’s visibility on Google’s search results pages."
+    },
+    {
+       "icons":"/images/static2.svg",
+       "title":"Healthcare",
+       "link":"seo-by-industry/health",
+       "description":"We specialize in retaining website traffic for your patients in the healthcare industry. To ensure customer retention on your website, we offer SEO services."
+    },
+    {
+      "icons":"/images/static3.svg",
+       "title":"Travel",
+       "link":"seo-by-industry/automotive-transportation",
+       "description":"Travel companies reach their targeted audiences with the help of our elite SEO services. This will help in more revenue for the business."
+    },
+    {
+      "icons":"/images/static4.svg",
+       "title":"Real Estate",
+       "link":"seo-by-industry/florida-seo-company",
+       "description":"Branding is the most crucial component in the real estate industry. Effective branding helps to attract more customers, which will surely drive profitability for real estate owners."
+    },
+    {
+      "icons":"/images/static7.svg",
+       "title":"Restaurant",
+       "link":"seo-by-industry/food-beverage",
+       "description":"The restaurant industry gains more competition as people are more conscious of trying different food beverages. This makes us help them go bigger in a different manner from competitors."
+    },
+    {
+      "icons":"/images/static5.svg",
+       "title":"Electronics",
+       "link":"seo-by-industry/tech/",
+       "description":"In electronics, we offer exceptional SEO services to drive organic traffic. This will result in exponential business growth in the electronics industry."
+    },
+    {
+      "icons":"/images/static6.svg",
+       "title":"Finance",
+       "link":"seo-by-industry/finance/",
+       "description":"We have helped the finance industry to grow along with facilitating finance marketer owners to gain revenue."
+    }
+    ]
+    },
+    "new_york_seo_company":{
+"title":"We Have Worked Across Different Types Of Sectors",
+     "cards": [
+      {
+       "icons":"/images/static8.svg",
+       "title":"Education Marketing",
+       "link":"seo-by-industry/education",
+       "description":""
+    }
+      ,
+    {
+      "icons":"/images/static1.svg",
+       "title":"Jewellary Marketing",
+       "link":"seo-by-industry/jewellery",
+       "description":""
+    },
+   
+    {
+      "icons":"/images/static3.svg",
+       "title":"Travel Marketing",
+       "link":"seo-by-industry/automotive-transportation",
+       "description":""
+      },
+    {
+      "icons":"/images/static4.svg",
+       "title":"Real Estate Marketing",
+       "link":"seo-by-industry/real-estate",
+       "description":""
+    },
+    {
+      "icons":"/images/static7.svg",
+       "title":"Food Beverages Marketing",
+       "link":"seo-by-industry/food-beverage",
+       "description":""
+    },
+    {
+      "icons":"/images/static5.svg",
+       "title":"Electronics Marketing",
+       "link":"seo-by-industry/tech/",
+       "description":""
+    },
+    {
+      "icons":"/images/static6.svg",
+       "title":"Finance Marketing",
+       "link":"seo-by-industry/finance/",
+       "description":""
+    },
+    {
+      "icons":"/images/static2.svg",
+      "title":"You can be the next",
+      "link":"new-york-seo-company",
+      "description":""
+   }]
+    },
+    "florida_seo_company":{
+"title":"Industries We’ve Served the Most in SEO",
+     "cards": [
+      {
+       "icons":"/images/static8.svg",
+       "title":"Education Marketing",
+       "link":"seo-by-industry/education",
+       "description":""
+    }
+      ,
+    {
+      "icons":"/images/static1.svg",
+       "title":"Jewellary Marketing",
+       "link":"florida-seo-company",
+       "description":""
+    },
+   
+    {
+      "icons":"/images/static3.svg",
+       "title":"Travel Marketing",
+       "link":"seo-by-industry/automotive-transportation",
+       "description":""
+      },
+    {
+      "icons":"/images/static4.svg",
+       "title":"Real Estate Marketing",
+       "link":"seo-by-industry/real-estate",
+       "description":""
+    },
+    {
+      "icons":"/images/static7.svg",
+       "title":"Food Beverages Marketing",
+       "link":"seo-by-industry/food-beverage",
+       "description":""
+    },
+    {
+      "icons":"/images/static5.svg",
+       "title":"Electronics Marketing",
+       "link":"seo-by-industry/tech/",
+       "description":""
+    },
+    {
+      "icons":"/images/static6.svg",
+       "title":"Finance Marketing",
+       "link":"seo-by-industry/finance/",
+       "description":""
+    },
+    {
+      "icons":"/images/static2.svg",
+      "title":"Medical Marketing",
+      "link":"seo-by-industry/health",
+      "description":""
+   }]
+    }
+    ,
+    "blog_commenting_service":{
+     "cards" : [{
+        "plan": "Plan 50",
+         "comments": "Blog Comments (50)",
+         "submission": "Manual Submissions",
+          "report": "Detailed Submissions Report",
+        "time": "Submissions Time (5 Days)"
+    }
+    ,
+    {
+        "plan": "Plan 100", 
+        "comments": "Blog Comments (100)"
+        ,"submission": "Manual Submissions",
+         "report": "Detailed Submissions Report",
+        "time": "Submissions Time (7 Days)"
+    },
+    {
+        "plan": "Plan 200",
+         "comments": "Blog Comments (200)"
+        , "submission": "Manual Submissions",
+         "report": "Detailed Submissions Report",
+        "time": "Submissions Time (10 Days)"
+    },
+    {
+        "plan": "Plan 300",
+         "comments": "Blog Comments (300)"
+        ,"submission": "Manual Submissions",
+         "report": "Detailed Submissions Report",
+        "time": "Submissions Time (15 Days)"
+    }
+    ]
+    
+    },
+
+    "home_agency":{
+      "title":"What to look for when choosing a digital marketing agency?",
+      "description": "In the digital marketing world, finding the perfect agency partner requires careful consideration. There are various factors that need to be considered when selecting a digital marketing agency:"
+,
+           "cards": [
+            {
+            
+             "title":"Expertise and Track Record:",
+            
+             "description":"Evaluate the agency's experience and success in delivering effective campaigns across diverse industries."
+          },
+          {
+            
+            "title":"Transparency Matters:",
+           
+            "description":"Seek an agency that is transparent about its strategies, methods, and past results, avoiding those promising unrealistic overnight success."
+         },
+         {
+            
+          "title":"Comprehensive Service Offering:",
+          "description":"Opt for an agency that provides a wide range of services encompassing SEO, social media, content creation, and analytics."
+       },
+       {
+            
+        "title":"Skillful Team:",
+       
+        "description":"Ensure the agency's team possesses a diverse skill set, from strategic planning and design to copywriting and data analysis."
+     },
+     {
+            
+      "title":"Customized Approach:",
+     
+      "description":"Inquire about their approach to understanding your business and target audience, aiming for a strategy aligned with your brand's unique"
+   },
+   {
+            
+    "title":"Budget Alignment:",
+   
+    "description":"Select a digital marketing agency that offers the best quality services at affordable prices."
+ }
+,
+{
+            
+  "title":"Effective Communication:",
+ 
+  "description":"Emphasize open communication and collaboration, seeking an agency that maintains regular updates and engages closely with your team.You can grow your business to new digital heights by partnering with the right internet marketing agency."
+}
+
+        ]
+      }
+,
+"home_certificate":{
+  "title":"W3era wins Certification of Recognition in India 5000 Best MSME Award for Quality excellence",
+  "cards":[
+    {
+      "description":"We are thrilled to announce that W3era, the best digital marketing company, has been awarded the Certification of Recognition in India 5000 Best MSME Award for Quality Excellence. This award is a testament to our team's unwavering commitment to delivering high-quality digital marketing services to our clients."
+    },
+    {
+"description":"The India 5000 Best MSME Award is a prestigious recognition program that celebrates outstanding Micro, Small, and Medium Enterprises (MSMEs) in India. The certification process involves a rigorous evaluation of each nominee's business practices, quality standards, innovation, and customer service."
+    },
+    {
+      "description":"At W3era, we are deeply honored to have received this award, and we believe it reflects the hard work and dedication of our talented team. Our commitment to quality excellence is at the heart of everything we do, and we strive to provide our clients with the best possible digital marketing solutions tailored to their unique business needs."
+    },
+    {
+      "description":"By choosing W3era as your digital marketing partner, you can be assured of receiving exceptional service and results that will help your business grow and succeed in today's competitive online landscape. We are grateful for the recognition provided by India 5000 Best MSME Award, and we look forward to continuing to exceed our client 's expectations."
+    }
+  ]
+
+}
+,
+"academyFaq":[
+  {
+    "title":"      What types of courses are offered at W3era?               ",
+    "description":"W3era offers trending digital marketing courses in SEO, Google Ads, Social Media Marketing, and CMS (WordPress and Shopify). The duration of this course is between 4-5 months."
+
+  },
+  {
+    "title":"What sets W3era’s certification apart from others?",
+    "description":"W3era’s certification stands out due to its expert-crafted curriculum, practical training, live project work, and internships. Apart from this, the whole academy operates with the strong support of experienced marketers, adding even more credibility to the platform."
+  }
+  ,
+  {
+    "title":" What will I gain from taking W3era’s digital marketing courses?",
+    "description":"You’ll gain valuable skills in digital marketing that can level up your resume, boost your career prospects, and increase job opportunities. You will also get a 6-month paid internship at W3era along with a certificate."
+  }
+,
+{
+  "title":"  Does W3era provide practical experience in their courses?   ",
+  "description":"Yes, the courses include practical experiences such as live project work and a 6-month paid internship. We run our high-tech physical classrooms in Jaipur, enhancing the excitement and interaction among students."
+},
+{
+  "title":" How are the courses delivered?",
+  "description":"Courses are delivered through a combination of high-tech classroom sessions and online learning modules bringing time and place utility to your doorsteps."
+
+},
+{
+  "title":" Are the courses suitable for beginners? ",
+  "description":"Yes, W3era offers both basic and advanced courses, making them suitable for beginners and experienced professionals alike."
+},
+{
+  "title":" How do W3era’s courses differ from other digital marketing programs?",
+  "description":"W3era’s courses combine in-depth theoretical knowledge with practical, hands-on experience through live projects and internships. We continuously update our content to reflect the latest industry trends, ensuring relevance and effectiveness. This approach provides students with both the skills and real-world applications needed to excel in digital marketing."
+},
+{
+  "title":"Is job placement assistance available after completing a course? ",
+  "description":"Yes, W3era offers 100% placement assistance to help graduates find their first job in digital marketing."
+}
+],
+"case_study":
+  {
+    "title":"Case Studies",
+"card":[
+  {
+    "service_name":"6.3K Quality Backlinks Created",
+    "client":{
+      "title":"Happy Client:",
+      "vict":"Vict:An innovative construction technology company leveraging AI to transform the construction industry.",
+      "service":{
+        "title":"Services Leveraged:",
+        "list":["SEO Audit & Strategy Development","Keyword Research and Optimization",
+        "Link-Building Campaign","Content Marketing","Technical SEO Implementation"]
+      }
+    },
+    "project":{
+      "description":"Viact.ai is a leader in AI-driven construction technology. It aimed to boost its online presence and traffic. It wanted to increase its domain authority too. This would help it compete in the construction tech space. Viact.ai's AI project management software needed a strong SEO strategy to showcase its services to a global audience.W3era collaborated with Viact.ai on a custom SEO campaign. It focused on keyword research, link-building, and content optimization. W3era faced tough competition and a need for quality backlinks. But, it delivered excellent results that surpassed expectations."
+    },
+    "Difference_images":["/seo-company/cs1.webp"],
+    "client_say":{
+      "description":"We are thrilled with W3era's results from the SEO link-building campaign.Their expertise and strategy improved our online presenThe SEO Company got high-quality backlinks from reputable industry sites. This led to a considerable improvement in our search rankings and organic traffic",
+      "position":"ce in construction tech.",
+      "name":"— Viact.ai"
+    }
+  }
+  ,
+  {
+    "service_name":"10 Keywords Ranked On First Page",
+    "client":{
+      "title":"Happy Client:",
+      "vict":"Boyner Clinic: A New Delhi pioneer in custom orthotics and foot care. It specializes in biomechanical corrections using innovative French techniques.",
+      "service":{
+        "title":"Services Leveraged:",
+        "list":["SEO Audit & Strategy Development","Keyword Research and Optimization",
+        "Link-Building Campaign","Content Marketing","Technical SEO Implementation","Backlink Acquisition"]
+      }
+    },
+    "project":{
+      "description":"Boyner Clinic, a leader in orthotics, sought to boost its online visibility. It aimed to attract more traffic and improve keyword rankings for its custoorthotics Their primary goal was to become a trusted local and global authority in foot health and biomechanics.W3Era collaborated with Boyner Clinic to create a custom SEO strategy. It included thorough keyword research, local SEO campaigns, and engaging content. The SEO team faced challenges like a competitive market and complex technical SEO. But, we achieved great results. It solidified Boyner Clinic's position as an industry leader."
+    },
+    "Difference_images":["/seo-company/cs2.webp","/seo-company/cs5.webp"],
+    "client_say":{
+      "description":"We are very pleased with the results delivered by W3Era SEO Company. Their SEO expertise has led to a considerable improvement in our online presence and visibility.Despite the competitive orthotics industry, they improved our search rankings and organic traffic.",
+      "name":"— Boyner Clinic"
+    }
+  },
+  {
+    "service_name":"17.5K+ Unique Visitors Generated",
+    "client":{
+      "title":"Happy Client:",
+      "vict":"Mays.com.au: A top Australian provider of jade jewellery and gemstones. They offer custom designs and high-quality craftsmanship.",
+      "service":{
+        "title":"Services Leveraged:",
+        "list":["SEO Audit & Strategy Development","Keyword Research and Optimization",
+        "Link-Building Campaign","Content Marketing","Technical SEO Implementation","Backlink Acquisition"]
+      }
+    },
+    "project":{
+      "description":"<li>Mays.com.au aimed to be the top jade and gemstone jewellery retailer in a tough market. They had the goal of organic traffic, better keyword rankings, and a better user experience on the website.</li><li>W3Era SEO team came up with a bespoke SEO strategy tailored to Mays.com.au's needs. We achieved this through keyword research, content creation, and SEO fixes. The campaign improved the website's search visibility and user engagement. It made Mays.com.au a top jade jewellery provider despite stiff competition</li>"
+    },
+    "Difference_images":["/seo-company/cs3.webp"],
+    "client_say":{
+      "description":"“We are happy with the results achieved through our collaboration with W3Era SEO experts. Their expertise in SEO has made a remarkable difference for Mays.com.au. W3Era's keyword and content strategies have improved our online visibility, despite the industry's competitiveness.W3Era has exceeded our expectations, delivering impressive growth in our digital presence. We look forward to our partnership with this SEO agency as we strengthen our position in the jewellery industry.",
+      "name":"— Mays.com.au"
+    }
+  },
+  {
+    "service_name":"100%+ Impressions boosted",
+    "client":{
+      "title":"Happy Client:",
+      "vict":"Geeks Kart: An online platform for the latest tech news, reviews, and insights for a tech-savvy audience",
+      "service":{
+        "title":"Services Leveraged:",
+        "list":["SEO audit and technical optimisation","Keyword research and targeting",
+        "Content creation and optimisation","Backlink Acquisition Campaign","User Engagement Enhancements"]
+      }
+    },
+    "project":{
+      "description":"<li>GeeksKart aimed to be the top new business in a crowded e-commerce market for electronics. They had the goal of increasing sales with organic traffic from the national market in India.</li><li>W3Era came up with a bespoke SEO strategy tailored to their needs. We achieved this with keyword research, content creation, and SEO. The campaign improved the website's search visibility and user engagement. It also increased the impressions and CTR for the organic keywords on Google Search. </li>"
+    },
+    "Difference_images":["/seo-company/cs4.webp","/seo-company/cs5.webp"],
+    "client_say":{
+      "description": "W3era people are amazing; their team delivered exceptional results for our SEO campaign at GeeksKart. Their expertise has enhanced our online visibility and engagement. In three months, we saw a significant rise in organic traffic and a substantial boost in our search engine rankings. Their team's strategy for keyword optimization and quality content was impressive. It increased page views and the average session duration. The reduction in our bounce rate is a testament to the enhanced user experience they provided. Communication with their team was always clear, timely, and professional. They provided regular updates and detailed reports, keeping us informed about the progress. We highly recommend W3era as a professional SEO company to any business seeking top-tier SEO solutions.",
+      "name":"— GeeksKart"
+    }
+  }
+]
+  }
+,
+"seo_company_card2": 
+  {
+      "id": 25,
+      "title": "How W3era Works",
+      "description": "",
+      "is_icon": true,
+      "card": [
+          {
+              "id": 146,
+              "title": "Research and Consultation",
+              "title_tags": "h4",
+              "title_link": null,
+              "image":"/company/work1.svg",
+              "description": "<ul>\r\n\t<li>Learn about your business, audience, and competitors.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Audit your website to see what&rsquo;s working and what needs fixing.</li>\r\n</ul>",
+              "icon": null,
+              "icon_alt": null
+          },
+          {
+              "id": 147,
+              "title": "Strategy Development",
+              "title_tags": "h4",
+              "title_link": null,
+              "image":"/company/work2.svg",
+              "description": "<ul>\r\n\t<li>Make a detailed plan with clear steps to achieve your goals.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Focus on both quick wins and long-term growth.</li>\r\n</ul>",
+              "icon": null,
+              "icon_alt": null
+          },
+          {
+              "id": 148,
+              "title": "Execution",
+              "title_tags": "h4",
+              "image":"/company/work3.svg",
+              "title_link": null,
+              "description": "<ul>\r\n\t<li>Improve your site&rsquo;s content, technical features, and backlinks.</li>\r\n</ul>\r\n\r\n\r\n\r\n<ul>\r\n\t<li>Make your website faster and easier to use.</li>\r\n</ul>",
+              "icon": null,
+              "icon_alt": null
+          },
+          {
+              "id": 149,
+              "title": "Monitoring and Adjustments",
+              "title_tags": "h4",
+              "title_link": null,
+              "image":"/company/work4.svg",
+              "description": "<ul>\r\n\t<li>Track progress with real-time data.</li>\r\n</ul>\r\n\r\n \r\n\r\n<ul>\r\n\t<li>Adjust strategies based on what works best.</li>\r\n</ul>",
+              "icon": null,
+              "icon_alt": null
+          }
+      ]
+  },
+  "revenue":{
+    "title":"Unlock Your Business’s Full Potential with Strategic SEM",
+    "description": "Let our team craft a custom Search Engine Marketing strategy—powered by SEO, Google Ads, and CRO—that accelerates your traffic, leads, and sales. We don’t just drive clicks. We drive real, measurable business growth.",
+    "cards":[
+      {
+      "title":"1M+",
+      "description": "Ecommerce Transactions",
+      "image":"/images/revenue1.svg"
+    },
+      {
+      "title":"3M+",
+      "description": "Qualified Leads Generated",
+      "image":"/images/revenue2.svg"
+
+    },
+    {
+       "title":"10K+",
+      "description": "Happy Clients Across 35+ Countries",
+      "image":"/images/revenue3.svg"
+
+    }
+  
+  
+  ]
+  }
+
+  }
+  

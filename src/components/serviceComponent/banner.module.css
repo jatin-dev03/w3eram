@@ -1,0 +1,27 @@
+.bannerDescription :global(ul) {
+  list-style: disc;
+}
+
+.bannerDescription :global(h1),
+.bannerDescription :global(h2),
+.bannerDescription :global(h3),
+.bannerDescription :global(h4),
+.bannerDescription :global(h5),
+.bannerDescription :global(h6) {
+  color: #333333;
+}
+
+.bannerDescription :global(p),
+.bannerDescription :global(li),
+.bannerDescription :global(td),
+.bannerDescription :global(strong) {
+  color: #fff;
+}
+
+.bannerDescription :global(ol),
+.bannerDescription :global(ul) {
+  padding-left: 1.5rem;
+  list-style-type: disc;
+  color: #fff;
+  font-size: 20px !important;
+}

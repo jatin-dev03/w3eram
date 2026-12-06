@@ -1,0 +1,136 @@
+/* W3Era V2 Isolated Design Tokens & Utilities
+   Strictly scoped under .w3-v2-root so "/" and shared routes remain untouched. */
+
+.w3-v2-root {
+  --v2-blue: #1090d0;
+  --v2-logo-blue: #1b94d1;
+  --v2-blue-dark: #045e8b;
+  --v2-secondary-blue: #32bbff;
+  --v2-pink: #ef1649;
+  --v2-cta-pink: #da103f;
+  --v2-navy: #100e2e;
+  --v2-navy-2: #151337;
+  --v2-ink: #333333;
+  --v2-ink-secondary: #535353;
+  --v2-ink-muted: #7e8287;
+  --v2-surface-blue: #f1f8fc;
+  --v2-surface-pink: #fef1f4;
+  --v2-border: #e2e8f0;
+  --v2-border-blue: #d6eaf6;
+  --v2-white: #ffffff;
+
+  background-color: var(--v2-white);
+  color: var(--v2-ink);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.w3-v2-root h1,
+.w3-v2-root h2 {
+  font-family: var(--font-geist-serif), Georgia, serif;
+}
+
+.w3-v2-root h1 span,
+.w3-v2-root h2 span {
+  font-family: inherit;
+}
+
+.w3-v2-root ::selection {
+  background-color: var(--v2-blue);
+  color: var(--v2-white);
+}
+
+.w3-v2-root :focus-visible {
+  outline: 3px solid var(--v2-blue);
+  outline-offset: 2px;
+}
+
+.w3-v2-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Infidigit-inspired atmospheric hero wash re-skinned to W3Era light blue + light pink */
+.w3-v2-hero-bg {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(62% 58% at 14% 12%, rgba(16, 144, 208, 0.085) 0%, rgba(16, 144, 208, 0) 70%),
+    radial-gradient(50% 54% at 86% 18%, rgba(239, 22, 73, 0.06) 0%, rgba(239, 22, 73, 0) 72%),
+    linear-gradient(180deg, #f8fcff 0%, #ffffff 68%, #ffffff 100%);
+}
+
+/* Subtle dot-grid texture for WRanker showcase backdrop */
+.w3-v2-wranker-backdrop {
+  background-color: #f8fbfe;
+  background-image: radial-gradient(rgba(16, 144, 208, 0.12) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Smooth horizontal marquee for client logos with pause-on-hover/focus & reduced-motion support */
+@keyframes w3v2-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.w3-v2-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: w3v2-marquee 72s linear infinite;
+}
+
+.w3-v2-marquee-wrap:hover .w3-v2-marquee-track,
+.w3-v2-marquee-wrap:focus-within .w3-v2-marquee-track,
+.w3-v2-marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+/* Match main W3Era Header/Navbar/Footer container width across all viewports */
+.w3-v2-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .w3-v2-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .w3-v2-container {
+    width: 95%;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .w3-v2-container {
+    width: 80%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .w3-v2-marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .w3-v2-root *,
+  .w3-v2-root *::before,
+  .w3-v2-root *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

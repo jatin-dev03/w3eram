@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="USA Dallas Office">
+  <defs>
+    <clipPath id="usCircle">
+      <circle cx="60" cy="60" r="56" />
+    </clipPath>
+  </defs>
+  <g clipPath="url(#usCircle)">
+    <!-- Sky background -->
+    <circle cx="60" cy="60" r="56" fill="#A9D6EE" />
+    <!-- Soft clouds -->
+    <rect x="16" y="26" width="22" height="6" rx="3" fill="#FFFFFF" opacity="0.7" />
+    <rect x="78" y="34" width="24" height="6" rx="3" fill="#FFFFFF" opacity="0.7" />
+    <!-- Background skyline buildings -->
+    <rect x="20" y="54" width="14" height="36" fill="#4B7B99" />
+    <rect x="36" y="42" width="14" height="48" fill="#5D8FAD" />
+    <rect x="70" y="48" width="16" height="42" fill="#4B7B99" />
+    <rect x="88" y="58" width="12" height="32" fill="#5D8FAD" />
+    <!-- Iconic Dallas Reunion Tower -->
+    <rect x="57" y="44" width="6" height="46" fill="#E67E5A" />
+    <rect x="53" y="44" width="14" height="4" rx="2" fill="#D16440" />
+    <circle cx="60" cy="33" r="11" fill="#F29B76" stroke="#151337" strokeWidth="2" />
+    <circle cx="60" cy="33" r="6" fill="#FCE5D8" opacity="0.7" />
+    <line x1="60" y1="16" x2="60" y2="22" stroke="#151337" strokeWidth="2" strokeLinecap="round" />
+    <!-- Green trees / ground -->
+    <circle cx="24" cy="84" r="10" fill="#63A355" />
+    <circle cx="96" cy="84" r="10" fill="#63A355" />
+    <rect x="0" y="88" width="120" height="32" fill="#D4C8B4" />
+    <!-- Bottom label band -->
+    <rect x="0" y="92" width="120" height="28" fill="#BAE0F5" />
+    <text x="60" y="106" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontSize="13" fontWeight="800" fill="#151337" letterSpacing="1.2">USA</text>
+  </g>
+  <!-- Crisp outer border -->
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#151337" strokeWidth="4" />
+</svg>

@@ -1,0 +1,541 @@
+{
+    "industries":{
+        "title":"Industries We Serve",
+        "description":"With a troop of website development experts and industry-specific experience of more than 15 years, we are now serving our expert-driven services across various industries. ",
+   "cards":[
+    {
+        "index":"01",
+        "title":"Healthcare",
+        "image":"/images/serve1.png",
+        "points":["Patient-centric online portals",
+        "HIPAA-compliant platforms",
+        "Appointment scheduling systems"
+           ]
+    }
+    
+    ,{
+        "index":"02",
+        "title":"Retail",
+        "image":"/images/serve2.png",
+       "points": [
+    "E-commerce website solutions.",
+    "Inventory management systems.",
+    "Personalized shopping experiences."
+]
+    },
+    {
+        "index":"03",
+        "title":"Real Estate",
+        "image":"/images/serve3.png",
+       "points": [
+    "Property listing platforms.",
+    "Virtual tour integrations.",
+    "CRM for realtors."
+]
+    },
+
+    {
+        "index":"04",
+        "title":"Education",
+        "image":"/images/serve4.png",
+        "points": [
+    "E-learning management systems.",
+    "Interactive virtual classrooms.",
+    "Course subscription platforms."
+]
+
+    },
+
+    {
+        "index":"05",
+        "title":"Startups",
+        "image":"/images/serve5.png",
+       "points": [
+    "MVP website development.",
+    "Scalable tech solutions.",
+    "Investor-ready platforms."
+]
+    },
+
+    {
+        "index":"06",
+        "title":"Fintech",
+        "image":"/images/serve6.png",
+       "points": [
+    "Secure payment gateways.",
+    "Financial analytics dashboards.",
+    "Compliance-ready frameworks."
+]
+    },
+    {
+        "index":"07",
+        "title":"IT and Technology",
+        "image":"/images/serve7.png",
+       "points": [
+    "SaaS-based platforms.",
+    "Enterprise resource planning.",
+    "Cloud infrastructure solutions."
+]
+    }
+    ,
+    {
+        "index":"08",
+        "title":"Hospitality",
+        "image":"/images/serve8.png",
+        "points": [
+    "Online booking systems.",
+    "Restaurant management platforms.",
+    "Loyalty program integrations."
+]
+    }
+
+   ]
+    }
+    ,
+
+    "quickfacts":[
+        {
+            "counting":"18+",
+            "text":"Years of Serving Excellence"
+        },
+        {
+            "counting":"2k+",
+            "text":" Successful Projects Delivered"
+        },
+        {
+            "counting":"3k+",
+            "text":" Family of Happy Clients"
+        },
+        {
+            "counting":"50+",
+            "text":"Technologies Mastered"
+        }
+    ]
+    ,
+   "ourprocess": {
+    "title":"Our Process",
+    "description":" To deliver the best results, we follow a process crafted by experts and proven by results. ",
+    "cards":[
+
+    
+    {
+        "title": "Planning",
+        "description": "While creating a perfect blueprint for your dream website, our experts map out the journey, understanding your goals, audience, and the perfect route to success."
+    },
+    {
+        "title": "Designing",
+        "description": "With the finalized blueprint, we gather our creativity, resources, and experts in one space to craft a design that defines your business most uniquely."
+    },
+    {
+        "title": "Defining",
+        "description": "While laying the ground for your website, we ensure that your website’s features, architecture, and scope are top-notch and uncompromised."
+    },
+    {
+        "title": "Building",
+        "description": "This is the time when action has to take its pace. Our expert developers showcase their expertise by transforming static designs into dynamic, functional, and responsive sites."
+    },
+    {
+        "title": "Testing",
+        "description": "Before bringing the site to life, we investigate every detail, arrange tests, analyze compatibility and performance, and detect bugs. This ensures it runs flawlessly in all circumstances."
+    },
+    {
+        "title": "Deployment",
+        "description": "The stage is set and ready, and now, we bring your website to the spotlight. We launch your website in the digital world, ensuring all is perfect for the eyes of your audience."
+    },
+    {
+        "title": "Maintenance",
+        "description": "That's not where the journey ends. As your trusted companion, we will keep tracking, updating, and making enhancements to your website, making sure that it continues to stay powerful and relevant from the day of its launch."
+    }
+]
+   },
+    "service":
+    {
+        "title": "Our Services",
+        "description":"W3era, a reputed web development agency, takes pride in serving across all corners of the website development space. Our expertise spans from customization, covering the intricate concepts of server and software management to not stopping until we hand over a ready-to-rank website to our clients. Explore our services now!",
+       "services": [
+    
+        {
+            "icon":"/images/icon1.svg",
+            "icon_title":"Custom website Development ",
+            "image":"/images/image1.png",
+            "title":"Custom Development ",
+            "description":"At W3era, we commit to providing custom web development which means a website that meets your vision and our benchmarks. We understand every business has unique needs, to which our customized services contrast perfectly. We offer unparalleled benefits aligned with your website vision. ",
+            "subtitle":"Here’s why it’s a smart choice.",
+            "pionts":[
+                {"title":"Tailored Solutions:",
+                "descritpion":"We ensure your website aligns with your business needs without compromising a bit."
+                },
+                {
+                    "title":"Scalability:",
+                    "desctiption":"Unlike template solutions, we ensure seamless integration of new features or functionalities to let you grow digitally."
+                },
+                {
+                    "title":"Enhanced Performance:",
+                    "descritpion":"We optimize speed, responsiveness, and performance, ensuring better user engagement and search engine rankings."
+                },
+                {
+                    "title":"Unique Design:",
+                   "descritpion":"Stand out from competitors with a website designed precisely for you"
+                },
+                {
+                    "title":"Better Security:",
+                    "descritpion":"We create websites that are well-equipped with advanced security features to decrease vulnerabilities and protect data"
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon2.svg",
+            "icon_title":"Platform-Based Development",
+            "image":"/images/image1.png",
+            "title":"Platform-Based Development",
+            "description":"As a renowned web development agency, we specialize in platform-based development to get you the most web solutions catered specifically towards the platforms, ensuring that your website is optimized at the intended platform. Whether it's WordPress, Shopify, Magento, or CMS custom, we work to create seamless user-friendly experiences that go across all boards.",
+            "subtitle":"Here’s why it’s a smart choice.",
+            "pionts":[
+                {"title":"Platform-Specific Expertise:",
+                "descritpion":"We utilize the best powers served by varied platforms and provide optimum solutions for all your business requirements."
+                },
+                {"title":"Seamless Integration:",
+                "descritpion":"Our solution ensures smooth integration with third-party tools and plugins to create more functionality."
+                },
+                {"title":"Cost-Effective:",
+                "descritpion":"Choose the best-suited platform to save cost on unnecessary customizations."
+                },
+                {"title":"Scalable Solutions:",
+                "descritpion":"Our designed systems ensure that your business grows accordingly, allowing smooth upgradability and future scalability"
+                },
+                {"title":"Reliable Support:",
+                "descritpion":" Our team gives continuous support and updates that guarantee your platform runs smoothly."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon3.svg",
+            "icon_title":"Server management",
+            "image":"/images/image1.png",
+            "title":"Server Management ",
+            "description":"Managing servers is a challenging task, but W3era takes care of everything from setup to ongoing monitoring and maintenance. Our expert server management services ensure that your website or application runs smoothly, securely, and efficiently.",
+            "subtitle":"Here’s why it’s a smart choice.",
+            "pionts":[
+                {"title":"24/7 Monitoring:",
+                "descritpion":"We provide round-the-clock monitoring to detect and fix any issues before they affect your business"
+                },
+                {"title":"Proactive Maintenance:",
+                "descritpion":"Our team makes frequent updates and optimizations on your server to maximize server performance"
+                },
+                {"title":"Security-Focused:",
+                "descritpion":" We always maintain very strong security against outside attacks on your server."
+                },
+                {"title":" Performance Optimization:",
+                "descritpion":"Optimization on our servers ensures very quick load times and very seamless experiences on the user interface"
+                },
+                {"title":"Disaster Recovery:",
+                "descritpion":"Implement secure backups and recovery systems on our servers to prevent damage to your data"
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon4.svg",
+            "icon_title":"Software mangment",
+            "image":"/images/image1.png",
+            "title":"Software Management ",
+            "description":"We manage your software lifecycle with a smooth flow of development and deployment. We make sure your software systems work at peak, are continuously updated, and serve your business goals.",
+            "subtitle":"Here’s why it’s a smart choice.",
+            "pionts":[
+                {"title":"Efficient Workflow:",
+                "descritpion":"We streamline software processes to improve productivity and reduce operational overhead"
+                },
+                {"title":"Continuous Monitoring:",
+                "descritpion":" Our team monitors the software for performance and keeps it error-free and up-to-date."
+                },
+                {"title":"Custom Solutions:",
+                "descritpion":"We develop tailored solutions to meet your unique business requirements."
+                },
+                {"title":"Cost-Effective:",
+                "descritpion":"We maximize your software investments by managing updates, maintenance, and patches."
+                },
+                {"title":"Seamless Upgrades:",
+                "descritpion":" We ensure no disruption of operations while upgrading."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon5.svg",
+            "icon_title":"Cloud services",
+            "image":"/images/image1.png",
+            "title":"Cloud Services ",
+            "description":"Leverage the power of the cloud with W3era's Cloud Services, designed to offer flexibility, scalability, and efficiency. We manage your cloud infrastructure to support your growing digital needs with reliable, secure solutions.",
+            "subtitle":"Here’s why it’s a smart choice.",
+            "pionts":[
+                {"title":"Scalable Infrastructure:",
+                "descritpion":" Easily scale your cloud resources based on demand to keep your operations flexible."
+                },
+                {"title":"Cost Efficiency:",
+                "descritpion":"Pay only for what you use, reducing unnecessary overhead."
+                },
+                {"title":"High Availability:",
+                "descritpion":"We ensure that your cloud environment is up and running with minimal downtime."
+                },
+                {"title":"Security First:",
+                "descritpion":"We have powerful security protocols implemented to protect your data in the cloud."
+                },
+                {"title":" Custom Solutions:",
+                "descritpion":"We offer cloud solutions that fit your business model, whether public, private, or hybrid."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon6.svg",
+            "icon_title":"Web scraping",
+            "image":"/images/image1.png",
+            "title":"Web Scraping ",
+            "description":"We provide professional web scraping services to help you obtain valuable data from websites in a precise and efficient manner. Whether you need market research or competitor analysis, our solutions deliver actionable insights.",
+            "subtitle":"Here’s why it’s a smart choice.",
+            "pionts":[
+                {"title":"Data-Driven Insights:",
+                "descritpion":"We give you clean, structured data to fuel your decision-making process."
+                },
+                {"title":"Time-saving:",
+                "descritpion":" Automated data collection saves your time and enables you to do market research and analysis faster."
+                },
+                {"title":"Custom Scraping Solutions:",
+                "descritpion":"We tailor the scraping solutions to meet the specific data needs of clients."
+                },
+                {"title":"Efficient Automation:",
+                "descritpion":"Our solutions collect and process data at scale, reducing labor."
+                },
+                {"title":" High Accuracy:",
+                "descritpion":"We make sure the data we scrape is correct and updated, giving a competitive edge."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon7.svg",
+            "icon_title":"Automation",
+            "image":"/images/image1.png",
+            "title":"Automation ",
+            "description":"Celebrate the power of automation with W3era's customized solutions, designed to bring in efficiency and reduce manual tasks. Automate repetitive processes across various business functions, allowing you to focus on growth and innovation.",
+            "subtitle":"Here's why automation matters for your business:",
+            "pionts":[
+                {"title":"Increased Productivity::",
+                "descritpion":"Automate repetitive tasks save time and boost overall productivity."
+                },
+                {"title":" Cost Savings:",
+                "descritpion":"Reduce operational costs by eradicating manual processes and errors."
+                },
+                {"title":"Seamless Integration:",
+                "descritpion":" We integrate automation into your existing systems, ensuring minimal disruption."
+                },
+                {"title":"Scalable Solutions:",
+                "descritpion":" Our automation solutions grow with your business, adapting to new needs."
+                },
+                {"title":"Real-Time Monitoring:",
+                "descritpion":"Track automated tasks and processes in real-time for maximum efficiency."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon8.svg",
+            "icon_title":"Custom scripts",
+            "image":"/images/image1.png",
+            "title":"Custom Scripts ",
+            "description":"W3era's custom scripts are designed to streamline and automate your operations. Whether it's for data processing, website interactions, or internal workflows, we develop scripts tailored to meet your exact requirements",
+            "subtitle":"Here's why custom scripts are essential for your business:",
+            "pionts":[
+                {"title":"Tailored Solutions:",
+                "descritpion":"We craft scripts that are customized to address specific needs and challenges."
+                },
+                {"title":" Increased Efficiency:",
+                "descritpion":"Automate tedious tasks and workflows, saving time and reducing human error."
+                },
+                {"title":"Scalable and Flexible:",
+                "descritpion":" Our scripts grow with your business, changing with new needs and challenges."
+                },
+                {"title":"Seamless Integration:",
+                "descritpion":"Custom scripts are integrated seamlessly with your existing systems and platforms."
+                },
+                {"title":" Cost-Effective:",
+                "descritpion":"Our scripts optimize your processes, helping to reduce operational costs."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon9.svg",
+            "icon_title":"API Intigrations",
+            "image":"/images/image1.png",
+            "title":"API Integration ",
+            "description":"W3era excels at API integration, enabling your systems to communicate seamlessly with third-party platforms. Whether it's payment gateways, CRM systems, or social media, we integrate the tools you need to streamline your operations and enhance user experience.",
+            "subtitle":"Here's why API integration is a must for your business:",
+            "pionts":[
+                {"title":"Efficient Connectivity",
+                "descritpion":"We enable smooth communication between your systems and external services."
+                },
+                {"title":"Improved User Experience:",
+                "descritpion":"Enhance your platform by integrating useful third-party features."
+                },
+                {"title":"Save Time:",
+                "descritpion":"Automated interactions reduce manual intervention."
+                },
+                {"title":"Scalable Solutions:",
+                "descritpion":"The more your business scales, the more you can add new functionalities."
+                },
+                {"title":"Security and Compliance: :",
+                "descritpion":"We ensure that the APIs we integrate into your system are secure and compliant with industry standards."
+                }
+            ]
+
+        },
+        {
+            "icon":"/images/icon10.svg",
+            "icon_title":"Chrome Extension",
+            "image":"/images/image1.png",
+            "title":"Chrome Extension ",
+            "description":"Maximize digital presence and functionality with Chrome extensions custom-built by W3era. Whether the need is enhanced browser tools or unique web-based features, our extensions give your users the tailored experience you want.",
+            "subtitle":"Here's why you should invest in a custom Chrome extension:",
+            "pionts":[
+                {"title":"Customizable Features:",
+                "descritpion":"We create extensions designed to improve the user's experience and offer specific functionalities"
+                },
+                {"title":"Seamless Integration:",
+                "descritpion":" Your existing website or application will see smooth integration from our extensions."
+                },
+                {"title":"Time-Saving Tools:",
+                "descritpion":"Chrome extensions can automate processes and streamline your daily tasks."
+                },
+                {"title":" Improved User Engagement:",
+                "descritpion":"Add interactive and convenient features that increase user engagement."
+                },
+                {"title":" Scalable and Flexible:",
+                "descritpion":" Our extensions evolve with your needs and grow with your business."
+                }
+            ]
+
+        }
+        
+    ]
+}
+,
+
+    "technologies": {
+      "title": "Technologies, We are Master of",
+      "description": "As a web development agency, we don't just commit to delivering web development services, instead, our goal is to serve perfection! To attain this, we have expanded our accessibility across a wide range of platforms, frameworks, and tools. ",
+      "fields": [
+        {
+          "icon": "/service-img/icon1.svg",
+          "title": "Custom Development",
+          "technology": [
+          { "name": "HTML", "image": "/service-img/image1.svg" },
+          { "name": "CSS", "image": "/service-img/image2.svg" },
+          { "name": "JavaScript", "image": "/service-img/image3.svg" },
+          { "name": "Php", "image": "/service-img/image4.svg" },
+          { "name": "Angular", "image": "/service-img/image5.svg" },
+          { "name": "Next.Js", "image": "/service-img/image6.svg" },
+          { "name": "Bootstrap", "image": "/service-img/image7.svg" },
+          { "name": "Python", "image": "/service-img/image8.svg" },
+          { "name": "React.js", "image": "/service-img/image9.svg" },
+          { "name": "Node.js", "image": "/service-img/image10.svg" },
+          { "name": "Django", "image": "/service-img/image11.svg" },
+          { "name": "Express.js", "image": "/service-img/image12.svg" },
+          { "name": "Vue.js", "image": "/service-img/image13.svg" }
+        ]
+        },
+        {
+          "icon": "/service-img/icon2.svg",
+          "title": "Platform-Based Development",
+          "technology": [
+            { "name": "WordPress", "image": "/service-img/image21.svg" },
+            { "name": "Shopify", "image": "/service-img/image22.svg" },
+            { "name": "Webflow", "image": "/service-img/image23.svg" },
+            { "name": "Wix", "image": "/service-img/image24.svg" },
+            { "name": "Magento", "image": "/service-img/image25.svg" }
+          ]
+        },
+        {
+          "icon": "/service-img/icon3.svg",
+          "title": "Core Tech",
+          "technology": [
+            { "name": "C++", "image": "/service-img/image31.svg" },
+            { "name": "Ruby", "image": "/service-img/image32.svg" },
+            { "name": "Kotlin", "image": "/service-img/image33.svg" },
+            { "name": "Java", "image": "/service-img/image34.svg" },
+            { "name": "Perl", "image": "/service-img/image35.svg" }
+          ]
+        }
+      ]
+    },
+    
+        "organization": {
+          "title": "Know Technologies Closer To Industry Leaders",
+          "description": "Have you ever thought about the cutting-edge technologies that are being leveraged by industry leaders? The right choice of technologies just adds that missing sauce and puts very mess back to its place in the crucial process like web development. ",
+          "cards": [
+            {
+              "company": "Airbnb",
+              "logo": "/service-img/logo1.svg",
+              "technologies": [
+                { "name": "React Storybook", "image": "/service-img/image3.svg" },
+                { "name": "React Native", "image": "/service-img/image9.svg" },
+                { "name": "GraphQL", "image": "/service-img/image15.svg" }
+              ],
+              "impact": "By incorporating  React Storybook, React Native, and GraphQL, Airbnb has set a benchmark of seamless cross-platform experiences, efficient data handling, and pixel-perfect UI design, ultimately powering up user satisfaction and scalability."
+            },
+            {
+              "company": "BlinkIt",
+              "logo": "/service-img/logo2.svg",
+              "technologies": [
+                { "name": "Angular", "image": "/service-img/image5.svg" },
+                { "name": "React.js", "image": "/service-img/image9.svg" },
+                { "name": "Php", "image": "/service-img/image4.svg" }
+              ],
+              "impact": "BlinkIt utilizes frameworks like AngularJS, ReactJS, and Laravel, which has created an irresistible impact with its highly responsive, scalable, and efficient platform. This has added various plus points to the bucket like seamless user experiences, faster delivery processes, and robust backend management."
+            }
+           
+          ]
+        },
+        "dataCard": {
+    "title": "Why Choose W3era for Web Development Services?",
+    "descriptions": "We deliver innovative, tailored, and results-driven web solutions that empower your business to thrive online.",
+    "card": [
+        {
+            "image": "/images/c6.svg",
+            "title": "Custom Solutions",
+            "Descriptions": "We design websites that cater to your business needs, which makes them unique, functional, and aligned with your objectives."
+        },
+        {
+            "image": "/images/c2.svg",
+            "title": "Experienced Team",
+            "Descriptions": "We have 15+ years of experience and we ensure each one of them counts. Our team of experienced developers consists of technical expertise and creativity to deliver innovative and high-performing solutions."
+        },
+        {
+            "image": "/images/c3.svg",
+            "title": "User-Centric Designs",
+            "Descriptions": "We design intuitive interfaces with seamless navigation to keep your audience engaged and enhance their online experience."
+        },
+        {
+            "image": "/images/c4.svg",
+            "title": "Scalable Architecture",
+            "Descriptions": "Our sites are developed with scalability so that they will grow with your business and handle increasing demands effortlessly."
+        },
+        {
+            "image": "/images/c5.svg",
+            "title": "On-Time Delivery",
+            "Descriptions": "We deliver the project on time by maintaining a structured workflow without any compromise on quality and details."
+        },
+        {
+            "image": "/images/c1.svg",
+            "title": "On-Going Support",
+            "Descriptions": "Regular maintenance, updates, and optimization are provided continuously to ensure your website stays secure and is performing at its best."
+        }
+    ]
+}
+      
+  
+    
+}
+

@@ -1,0 +1,259 @@
+{
+  "generatedAt": "2026-12-02T09:14:28.654Z",
+  "endpointSuccessCount": 1115,
+  "metaSuccessCount": 1250,
+  "totalRoutes": 1091,
+  "failuresCount": 349,
+  "failures": [
+    {
+      "type": "endpoint",
+      "key": "latest-news/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "testimonials/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "employee/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "awards/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "web-development/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/local-seo/services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/company/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=custom-php-development-services-company/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=link-building-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=mobile-responsive-designing-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=ppc-company-in-florida/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/link-building-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/ppc-company-in-usa/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/ppc-company-in-florida/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=magento-web-development-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=ppc-company-in-usa/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=video-marketing-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=ppc-company-in-new-york/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/small-business-seo-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/ppc-services-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=orm-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=asp-dot-net-development-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/services/content-seo/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/services/b2b-seo/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=small-business-seo-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/pricing/seo-content-writing-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/new/seo/seo-for-real-estate-agents-indianapolis/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=new/seo/seo-for-real-estate-agents-indianapolis/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/ppc-company-in-new-york/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=ppc-services-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=mobile-seo-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=video-marketing/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/ecommerce-seo-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=ecommerce-seo-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/conversion-rate-optimization/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=website-migration-package/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "service-package/guest-posting-service-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=web-development-package/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=guest-posting-service-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=wordpress-development-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=conversion-rate-optimization/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=youtube-marketing-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=laravel-development-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=logo-design-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=cro-packages/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=web-design-services/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/services/technical-seo/website-speed-optimization/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/services/smb-seo/",
+      "status": 404
+    },
+    {
+      "type": "endpoint",
+      "key": "quick-link/slug/?slug=seo/services/gmb-management/",
+      "status": 404
+    }
+  ]
+}
